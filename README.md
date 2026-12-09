@@ -18,10 +18,11 @@ To keep this repository clean and well-maintained, please follow these rules whe
 
 ##  Official Repositories & Mirrors
 
-* **Primary GitLab Repo:** *(You are here!)*
-* **Primary GitHub Mirror:** https://github.com
-* **Backup GitHub:** https://github.com
-* **Hugging Face (Models & Fine-tunes):** https://huggingface.co *(Please upload any custom-trained or fine-tuned models here)*
+* **Primary GitLab Repo:** *(You are here!)* or this https://gitlab.com/neko-meow/ai-pro/
+* **Primary GitHub Mirror:** https://github.com/thisisforlearn/ai-pro
+* **Backup GitHub:** https://github.com/sudo-linux-neko/ai-pro
+* **Hugging Face (Models & Fine-tunes):** https://huggingface.co/neko-i-am-a-cat/ai-pro
+ *(Please upload any custom-trained or fine-tuned models here , if any)*
 
 ##  Maintainer & Contact Info
 
