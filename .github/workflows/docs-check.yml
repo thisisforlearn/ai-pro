@@ -1,0 +1,25 @@
+name: docs-check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check-docs:
+    runs-on: ubuntu-latest
+    steps:
+      # Scan the PR head tree...
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      # ...but run the BASE branch copy of the checker, so a PR cannot
+      # weaken its own gate. On push events base_ref is empty and this
+      # checks out the default branch (== head after merge).
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.base_ref }}
+          path: base-check
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.x"
+      - name: Run mechanical docs gate (base-branch checker)
+        run: python base-check/scripts/check_docs.py .

@@ -1,0 +1,30 @@
+# Secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+
+# Build/tooling output
+build/
+dist/
+target/
+__pycache__/
+*.egg-info/
+node_modules/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# Editor/OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Scratch — delete instead of committing; kept out of git by default
+scratch/
+tmp/
+*.log

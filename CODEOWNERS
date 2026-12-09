@@ -1,0 +1,13 @@
+# Every PR requires approval from a CODEOWNERS maintainer account
+# (not merely a typed name in the PR body). Reviewer eligibility is by HOST
+# account: reviewer != PR host author and != prompt-writer account; credited
+# git authorship alone does not disqualify. Single-maintainer exception:
+# where the sole owner is credited git author but is neither the host PR
+# author nor the prompt-writer (externally prompted work), the owner may
+# review. The gate scripts and CI definitions are owner-protected:
+# a PR must never weaken its own checks.
+* @thisisforlearn
+/scripts/ @thisisforlearn
+/.github/workflows/ @thisisforlearn
+/.github/pull_request_template.md @thisisforlearn
+/AGENTS.md @thisisforlearn

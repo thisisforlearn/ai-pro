@@ -1,0 +1,16 @@
+<type>: <imperative summary, <= 72 chars>
+
+<why this change is needed and what it does; anything reviewers must know>
+
+Co-authored-by: <only when a different human is git Author — see AGENTS.md §1 table>
+
+# Types: feat | fix | docs | refactor | test | perf | chore
+# One logical change per commit; split instead of bundling concerns.
+# Set the GIT AUTHOR from the AGENTS.md §1 case before committing, e.g.
+#   $env:GIT_AUTHOR_NAME='Vaibhav Agarwal'; $env:GIT_AUTHOR_EMAIL='nekomeowpurr@proton.me'
+# (a body "Author:" line does NOT set the git author header).
+# Attribution: nobody named in prompt -> owner is Author, delete the
+# Co-authored-by line above. One Credit: person -> they are Author (public
+# email exactly as supplied), keep an owner Co-authored-by trailer.
+# Never include secrets, tokens, .env contents, or personal account emails.
+# Lines starting with # are stripped by git and never reach the commit.
