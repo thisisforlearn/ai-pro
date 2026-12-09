@@ -24,16 +24,16 @@ To keep this repository clean and well-maintained, please follow these rules whe
 * **Hugging Face (Models & Fine-tunes):** https://huggingface.co/neko-i-am-a-cat/ai-pro
  *(Please upload any custom-trained or fine-tuned models here , if any)*
 
-##  Maintainer & Contact Info
+## author & Contact Info
 
 For easy reference (or for configuring your AI agents):
 
 * **Author:** Vaibhav Agarwal
 * **Email:** nekomeowpurr@proton.me
 * **GitLab:** https://gitlab.com
-* **GitHub (Main):** https://github.com
-* **GitHub (Backup):** https://github.com
-* **Hugging Face:** https://huggingface.co
+* **GitHub (Main):** https://github.com/thisisforlearn
+* **GitHub (Backup):** https://github.com/sudo-linux-neko
+* **Hugging Face:** https://huggingface.co/neko-i-am-a-cat
 
 
 
